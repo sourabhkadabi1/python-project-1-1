@@ -45,7 +45,7 @@ x = 0
 ranusch = 0
 botchoicein = 0
 round_count = 0
-max_rounds = 4
+max_rounds = 5
 result_texts = []
 
 
